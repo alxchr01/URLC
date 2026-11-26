@@ -1,0 +1,65 @@
+
+================================
+===== URLC INSPECTION REPORT ===
+================================
+
+================ New Files ================
+/home/vmuser/.cache/mesa_shader_cache/5a/edc27e24ab8e856c76ef48dda54ffd398afc26c3716ed3a10126e323855e3c
+/home/vmuser/.cache/mesa_shader_cache/db/e41cb35c2f8e835f72ebe3feaa3a147b03751abd9336f904c6cba6b05fbe77
+/home/vmuser/.local/share/gvfs-metadata/root-1ac9faad.log
+/home/vmuser/snap/firefox/common/.mozilla/firefox/mbhdoahb.default/datareporting/aborted-session-ping
+/home/vmuser/snap/firefox/common/.mozilla/firefox/mbhdoahb.default/sessionstore-backups/recovery.baklz4
+/home/vmuser/snap/firefox/common/.mozilla/firefox/mbhdoahb.default/sessionstore-backups/recovery.jsonlz4
+/home/vmuser/snap/firefox/common/.mozilla/firefox/mbhdoahb.default/sessionstore-logs/error-sessionrestore-1782231307315.txt
+
+================ Suspicious cache files ================
+
+================ Downloads ================
+
+================ New Network Connections ================
+Netid State  Recv-Q Send-Q    Local Address:Port    Peer Address:Port Process                             
+tcp   ESTAB  0      0             10.0.2.15:22          10.0.2.2:55246                                    
+tcp   ESTAB  0      0             10.0.2.15:35964  34.107.221.82:80    users:(("firefox",pid=9802,fd=56)) 
+tcp   ESTAB  0      0             10.0.2.15:35966  34.107.221.82:80    users:(("firefox",pid=9802,fd=85)) 
+tcp   ESTAB  0      0             10.0.2.15:46830   151.101.1.91:443   users:(("firefox",pid=9802,fd=116))
+tcp   ESTAB  0      0             10.0.2.15:49320  34.107.243.93:443   users:(("firefox",pid=9802,fd=136))
+tcp   ESTAB  0      0             10.0.2.15:49330  34.107.243.93:443   users:(("firefox",pid=9802,fd=137))
+tcp   ESTAB  0      0             10.0.2.15:53960 140.248.137.91:443   users:(("firefox",pid=9802,fd=142))
+tcp   ESTAB  0      0             10.0.2.15:55138 34.160.144.191:443   users:(("firefox",pid=9802,fd=147))
+tcp   LISTEN 0      4096            0.0.0.0:22           0.0.0.0:*                                        
+tcp   LISTEN 0      4096          127.0.0.1:631          0.0.0.0:*                                        
+tcp   LISTEN 0      4096      127.0.0.53%lo:53           0.0.0.0:*                                        
+tcp   LISTEN 0      4096         127.0.0.54:53           0.0.0.0:*                                        
+tcp   LISTEN 0      4096              [::1]:631             [::]:*                                        
+tcp   LISTEN 0      4096               [::]:22              [::]:*                                        
+udp   ESTAB  0      0      10.0.2.15%enp0s8:68          10.0.2.2:67                                       
+udp   UNCONN 0      0               0.0.0.0:40368        0.0.0.0:*     users:(("firefox",pid=9802,fd=108))
+udp   UNCONN 0      0               0.0.0.0:40410        0.0.0.0:*     users:(("firefox",pid=9802,fd=113))
+udp   UNCONN 0      0               0.0.0.0:41725        0.0.0.0:*     users:(("firefox",pid=9802,fd=91)) 
+udp   UNCONN 0      0               0.0.0.0:41827        0.0.0.0:*     users:(("firefox",pid=9802,fd=90)) 
+udp   UNCONN 0      0               0.0.0.0:48594        0.0.0.0:*     users:(("firefox",pid=9802,fd=130))
+udp   UNCONN 0      0               0.0.0.0:51813        0.0.0.0:*     users:(("firefox",pid=9802,fd=96)) 
+udp   UNCONN 0      0               0.0.0.0:5353         0.0.0.0:*                                        
+udp   UNCONN 0      0               0.0.0.0:55285        0.0.0.0:*     users:(("firefox",pid=9802,fd=89)) 
+udp   UNCONN 0      0               0.0.0.0:55623        0.0.0.0:*     users:(("firefox",pid=9802,fd=63)) 
+udp   UNCONN 0      0               0.0.0.0:58576        0.0.0.0:*     users:(("firefox",pid=9802,fd=117))
+udp   UNCONN 0      0             127.0.0.1:323          0.0.0.0:*                                        
+udp   UNCONN 0      0         127.0.0.53%lo:53           0.0.0.0:*                                        
+udp   UNCONN 0      0            127.0.0.54:53           0.0.0.0:*                                        
+udp   UNCONN 0      0                 [::1]:323             [::]:*                                        
+udp   UNCONN 0      0                  [::]:5353            [::]:*                                        
+
+================ New Firefox Files ================
+
+Inspection complete.
+
+--- STDERR ---
+comm: file 1 is not in sorted order
+comm: file 2 is not in sorted order
+comm: input is not in sorted order
+comm: file 1 is not in sorted order
+comm: file 2 is not in sorted order
+comm: input is not in sorted order
+comm: file 2 is not in sorted order
+comm: file 1 is not in sorted order
+comm: input is not in sorted order

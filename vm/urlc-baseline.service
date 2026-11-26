@@ -1,0 +1,9 @@
+[Unit]
+Description=URLC Baseline Generation
+
+[Service]
+Type=oneshot
+ExecStart=/home/vmuser/urlc/baseline.sh
+
+[Install]
+WantedBy=default.target

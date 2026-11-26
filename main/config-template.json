@@ -1,0 +1,12 @@
+{
+    "vm_name": "",
+    "snapshot_name": "",
+
+    "ssh_user": "",
+    "ssh_host": "",
+    "ssh_port": "",
+
+    "ssh_key": "",
+
+    "vm_urlc_dir": ""
+}
